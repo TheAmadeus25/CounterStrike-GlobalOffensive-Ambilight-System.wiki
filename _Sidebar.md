@@ -1,0 +1,24 @@
+**[Mainpage](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki)**
+
+**[Startseite]( )**
+***
+### **Get Started (English)**
+- **Installation (Windows)**
+  - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Node.js)**
+  - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration)**
+- **Configuration**
+  - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Script)**
+  - **[ESP8266]()**
+  - **[Customize]()**
+- **Troubleshooting**
+***
+### **Los legen (Deutsch)**
+(Bald)
+- **Installation (Windows)**
+  - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Node.js-(Deutsch))**
+  - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration-(Deutsch))**
+- **Konfiguration**
+  - **[Skript](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Skript)**
+  - **[ESP8266]()**
+  - **[Anpassen]()**
+- **Fehlerbehebung**
