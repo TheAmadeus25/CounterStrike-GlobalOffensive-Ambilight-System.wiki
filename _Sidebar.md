@@ -7,7 +7,7 @@
   - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Node.js)**
   - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Gamestate-Integration)**
 - **Configuration**
-  - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Script)**
+  - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Script)**
   - **[ESP8266]()**
   - **[Customize]()**
 - **Troubleshooting**
