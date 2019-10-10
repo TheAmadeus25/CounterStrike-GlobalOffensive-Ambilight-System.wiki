@@ -1,6 +1,6 @@
 # IP and Port
 
-❗ Did you read and follow the Wiki pages like **[Gamestate Integration: IP](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration#ip-address)** and **[Gamestate Integration: Port](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration#port)**? If you can answer this with "**YES**", well **[Congratulation](https://youtu.be/3NuFVQk_CCs?t=14)**! You are almost done!
+❗ Did you read and follow the Wiki pages like **[Gamestate Integration: IP](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Gamestate-Integration#ip-address)** and **[Gamestate Integration: Port](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Gamestate-Integration#port)**? If you can answer this with "**YES**", well **[Congratulation](https://youtu.be/3NuFVQk_CCs?t=14)**! You are almost done!
 
 Open the script `obs.js` with Notepad and adjust `port` and `host`. Use the same as before.
 
