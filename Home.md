@@ -1,4 +1,4 @@
-Welcome to the CounterStrike-GlobalOffensive-Ambilight-System wiki!
+Welcome to the CounterStrike GlobalOffensive Ambilight-System wiki!
 
 **Wiki isn't finished, but I can't write until this Repository is released. At the moment, I do Copy&Past without the right URL XD**
 
