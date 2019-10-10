@@ -5,7 +5,7 @@
 ### **Get Started (English)**
 - **Installation (Windows)**
   - **[Arduino IDE](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Installation-Windows-(English))**
-  - **[Setting]()**
+  - **[Setting](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Setting)**
   - **[Prepare ESP8266]()**
   - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Node.js)**
   - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Gamestate-Integration)**
