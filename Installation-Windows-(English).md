@@ -9,10 +9,10 @@ Now, you need to download one file/software:
 
 | Version       | Type          | Purpose       |
 | :-----------: | :-----------: | ------------- |
-| 1.8.7         | installer     | ESP8266       |
+| 1.8.8         | installer     | ESP8266       |
 
 ***
-After Downloading, just install **1.8.7** and accept everything.
+After Downloading, just install **1.8.8** and accept everything.
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/2.PNG)
 
