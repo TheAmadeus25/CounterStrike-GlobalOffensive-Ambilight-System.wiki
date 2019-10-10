@@ -5,7 +5,7 @@
 ### **Get Started (English)**
 - **Installation (Windows)**
   - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Node.js)**
-  - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration)**
+  - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Gamestate-Integration)**
 - **Configuration**
   - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Script)**
   - **[ESP8266]()**
