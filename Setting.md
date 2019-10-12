@@ -1,5 +1,5 @@
 It's necessary for our project.
-Just open in **1.8.8**, **Data → Setting** (or similar)
+Just open in **1.8.8**, **Data → Setting** *(or similar)*
 
 ![](https://github.com/TheAmadeus25/LaColorduino/blob/master/WikiFiles/12.1-git.PNG)
 
