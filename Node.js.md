@@ -2,7 +2,7 @@ You need to download the **script** and the **gamestate integration configuratio
 
 ******
 
-First, download **[Node.js Framework recommended for most users](https://nodejs.org/)** for Windows.
+Next, download **[Node.js Framework recommended for most users](https://nodejs.org/)** for Windows.
 
 ![1](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/blob/master/WikiFiles/1.PNG)
 
