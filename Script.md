@@ -6,7 +6,14 @@ Open the script `obs.js` with Notepad and adjust `port` and `host`. Use the same
 
 E.g `port=65000;` and `host = '192.168.178.2';`
 
+You need to do this step for `espPort` and `espIP`, aswell. If you don't know which address your board is using, just plug it in, open the Serial console and restart your board by pressing **RESET**. After a short time, it shows the IP adress + port.
+
+E.g `espPort=65001;` and `espIP = '192.168.178.48';`
+
 Save this File as `*.js` and close it.
+
+![Serial console](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/blob/master/WikiFiles/ESP8266_IP.PNG)
+
 ***
 # First Start
 
@@ -21,5 +28,5 @@ Now, _drag and drop_ `obs.js` inside the console and press **ENTER**.
 E.g. File is located here `C:\Folder\obs.js`, just write `cd C:\Folder`, followed by `node obs.js`.
 
 ![5](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/blob/master/WikiFiles/5.PNG)
-***
-I'll add more info, soon
+
+*(Picture may be outdated)*
