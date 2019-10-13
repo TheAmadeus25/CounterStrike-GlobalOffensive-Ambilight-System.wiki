@@ -12,8 +12,10 @@
   - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Gamestate-Integration)**
 - **Configuration**
   - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/Script)**
-  - **ESP8266**
   - **Customize**
+- **Hardware**
+  - **ESP8266**
+  - **LED Strip**
 - **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
