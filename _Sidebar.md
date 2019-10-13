@@ -16,6 +16,7 @@
 - **Hardware**
   - **ESP8266**
   - **[LED Strip](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-Ambilight-System/wiki/LED-Strip)**
+- **Connecting**
 - **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
